@@ -4,7 +4,7 @@
 [(https://github.com/Pimentazx/spotify-playlist)]
 
 ## URL pública (deploy)
-[COLOQUE_AQUI_A_URL_PÚBLICA]
+[(https://pimentazx.github.io/spotify-playlist/)]
 
 ---
 
@@ -18,7 +18,7 @@ Planejei a jornada do usuário de forma simples e direta: chegada → tutorial r
 - Paleta de cores exigida aplicada via CSS variables.
 
 ## Uso de IA
-Usei IA principalmente para agilizar a criação do conteúdo do curso. Pedi ajuda na elaboração das perguntas e na formatação do feedback, garantindo que fossem claras e objetivas. Também utilizei o autocomplete do GitHub Copilot para acelerar a escrita do código, mantendo boas práticas e consistência no projeto.
+Usei IA principalmente para agilizar a criação do conteúdo do curso. Pedi ajuda na elaboração das perguntas, garantindo que fossem claras e objetivas. Também utilizei o autocomplete do GitHub Copilot para acelerar a escrita do código, mantendo boas práticas e consistência no projeto.
 
 ## Desafios
 - Persistência de estado e botões dos exercícios: Garantir que o progresso fosse mantido mesmo após recarregar a página, incluindo desativar botões quando o usuário acertava ou esgotava tentativas. Solução: salvei attemptsUsed, attemptsLeft e status no localStorage e atualizei os botões e feedbacks ao carregar a página.
@@ -29,5 +29,7 @@ Usei IA principalmente para agilizar a criação do conteúdo do curso. Pedi aju
 ```bash
 git clone <repo-url>
 cd spotify-playlist-course
+
+```
 
 2. Abrir index.html no navegador
