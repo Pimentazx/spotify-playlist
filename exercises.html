@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Exercícios — Front-End</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Navegação exercícios">
+            <a class="nav__brand" href="index.html">Playlist Lab</a>
+            <ul class="nav__list">
+                <li><a href="tutorial-playlist.html">Tutorial</a></li>
+                <li><a href="index.html">Início</a></li>
+            </ul>
+            <button id="theme-toggle-3" class="btn btn--ghost" aria-pressed="false">🌙</button>
+        </nav>
+    </header>
+
+    <main class="container main-content" id="main" tabindex="-1">
+        <h1>Exercícios — conceitos de Front-End</h1>
+
+        <!-- EXERCÍCIO 1: Escolha Única -->
+        <section class="exercise" id="q1" data-type="single">
+            <h2>1. Qual tag HTML é mais apropriada para definir o conteúdo principal da página?</h2>
+            <form class="exercise__form" aria-labelledby="q1">
+                <fieldset>
+                    <legend class="sr-only">Escolha única</legend>
+                    <label><input type="radio" name="q1" value="header"> &lt;header&gt;</label>
+                    <label><input type="radio" name="q1" value="main"> &lt;main&gt;</label>
+                    <label><input type="radio" name="q1" value="section"> &lt;section&gt;</label>
+                </fieldset>
+                <div class="exercise__actions">
+                    <button class="btn" data-action="answer">Responder</button>
+                    <div class="exercise__meta">
+                        <small class="attempts">Tentativas restantes: <span class="attempts-num">3</span></small>
+                    </div>
+                </div>
+                <div class="exercise__feedback" aria-live="polite"></div>
+            </form>
+        </section>
+
+        <!-- EXERCÍCIO 2: Múltipla Escolha -->
+        <section class="exercise" id="q2" data-type="multiple">
+            <h2>2. Quais propriedades CSS podem ser usadas para alterar o tamanho e o estilo do texto? (Marque
+                todas que se aplicam)</h2>
+            <form class="exercise__form" aria-labelledby="q2">
+                <fieldset>
+                    <legend class="sr-only">Múltipla escolha</legend>
+                    <label><input type="checkbox" name="q2" value="font-size"> font-size</label>
+                    <label><input type="checkbox" name="q2" value="font-weight"> font-weight</label>
+                    <label><input type="checkbox" name="q2" value="text-align"> text-align</label>
+                    <label><input type="checkbox" name="q2" value="background-color"> background-color</label>
+                </fieldset>
+                <div class="exercise__actions">
+                    <button class="btn" data-action="answer">Responder</button>
+                    <div class="exercise__meta">
+                        <small class="attempts">Tentativas restantes: <span class="attempts-num">3</span></small>
+                    </div>
+                </div>
+                <div class="exercise__feedback" aria-live="polite"></div>
+            </form>
+        </section>
+
+        <!-- EXERCÍCIO 3: Combobox -->
+        <section class="exercise" id="q3" data-type="select">
+            <h2>3. Qual linguagem é usada para estilizar páginas web?</h2>
+            <form class="exercise__form" aria-labelledby="q3">
+                <label for="select-q3" class="sr-only">Escolher resposta</label>
+                <select id="select-q3" name="q3">
+                    <option value="">-- selecione --</option>
+                    <option value="HTML">HTML</option>
+                    <option value="CSS">CSS</option>
+                    <option value="JavaScript">JavaScript</option>
+                </select>
+
+                <div class="exercise__actions">
+                    <button class="btn" data-action="answer">Responder</button>
+                    <div class="exercise__meta">
+                        <small class="attempts">Tentativas restantes: <span class="attempts-num">3</span></small>
+                    </div>
+                </div>
+
+                <div class="exercise__feedback" aria-live="polite"></div>
+            </form>
+        </section>
+
+        <div class="score__box">
+            <button id="show-score" class="btn btn--accent">Ver pontuação</button>
+            <div id="final-score" aria-live="polite"></div>
+        </div>
+
+    </main>
+
+    <footer class="site-footer container">
+        <small>© 2025 Playlist Lab</small>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
